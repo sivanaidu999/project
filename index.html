@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Committee</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Our Committee</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="images.html">Images</a>
+      <a href="videos.html">Videos</a>
+    </nav>
+  </header>
+
+  <section class="slideshow-container">
+    <div class="slide fade">
+      <img src="assets/images/member1.png" alt="Member 1">
+      <div class="caption">John Doe – President</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="assets/images/member2.png" alt="Member 2">
+      <div class="caption">Jane Smith – Secretary</div>
+    </div>
+
+    <div class="slide fade">
+      <img src="assets/images/member3.jpeg" alt="Member 3">
+      <div class="caption">Robert Brown – Treasurer</div>
+    </div>
+
+    <a class="prev" onclick="changeSlide(-1)">❮</a>
+    <a class="next" onclick="changeSlide(1)">❯</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Committee. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
